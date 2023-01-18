@@ -9,7 +9,6 @@ It does include graphical representations to get an easy overview of the differe
 2. **Deployment**  
 In this part you will find the steps required to deploy the application. As with all applications we do recommend to first test and validate the app in a non-production environment prior to deploying it to production.
 
-
 3. **Configuration**  
 This part will focus on the different parts of the Teams AA/CQ Orchestrator App and how you can configure them.
 
